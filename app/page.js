@@ -52,6 +52,12 @@ export default function Page() {
           </Link>
         </li>
 
+        <li>
+          <Link href="/week-10" className="hover:underline">
+            Week 10 Assignment
+          </Link>
+        </li>
+
       </ul>
     </main>
   );
