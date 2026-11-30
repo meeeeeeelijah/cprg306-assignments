@@ -56,6 +56,12 @@ export default function Home() {
       >
         Week 9 Assignment
       </Link>
+      <Link
+        href="/week-10"
+        className="rounded-full bg-foreground px-5 py-3 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc]"
+      >
+        Week 10 Assignment
+      </Link>
     </main>
   );
 }
